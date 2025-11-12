@@ -1,0 +1,5 @@
+print("                     Welcome in !                 ")
+print("                 ====ReadPoint====                ")
+name = input(" Please enter your name :")
+print("             >>>Open to readers of all ages<<<    ")
+print("📌 =====Get 25% off when you purchase the complete Harry Potter collection.=====📌")
